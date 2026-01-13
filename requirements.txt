@@ -1,0 +1,3 @@
+#### **Fichier 3 : `requirements.txt`**
+```
+flask==2.3.2
